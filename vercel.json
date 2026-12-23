@@ -1,5 +1,9 @@
 {
   "rewrites": [
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+    { "source": "/signup", "destination": "/index.html" },
+    { "source": "/login", "destination": "/index.html" },
+    { "source": "/search", "destination": "/index.html" },
+    { "source": "/movie/:id", "destination": "/index.html" },
+    { "source": "/favorites", "destination": "/index.html" }
   ]
 }

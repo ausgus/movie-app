@@ -52,8 +52,8 @@ function App() {
             <Route path='/signup' element={<SignupPage />} />
             <Route path='/login' element={<LoginPage />} />
             <Route path='/search' element={<SearchPage />} />
+            <Route path='/movie/:id' element={<DetailPage />} />
             <Route element={<ProtectedRoutes authenticate={authenticate} />}>
-              <Route path='/movie/:id' element={<DetailPage />} />
               <Route path='/favorites' element={<Favorites />} />
             </Route>
             <Route path='*'element={

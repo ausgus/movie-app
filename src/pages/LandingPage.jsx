@@ -2,7 +2,6 @@ import usePopularMovies from '../hooks/usePopularMovies';
 import LoadingOverlay from '../components/LoadingOverlay';
 import MoviesGrid from "../components/MovieGrid";
 import StateMessage from '../components/StateMessage';
-import { isDemoMode } from "../services/api";
 
 
 
@@ -20,7 +19,6 @@ const LandingPage = () => {
         <p className="page-heading__description">영화 카드를 눌러 이야기를 만나 보세요.</p>
       </div>
 
-      {isDemoMode && <p className='demo-notice'>예제 영화로 둘러보는 중입니다. 실시간 인기 순위와 다릅니다.</p>}
 
       {error ? (
         <StateMessage title='영화를 불러오지 못했습니다.' description={error} />
