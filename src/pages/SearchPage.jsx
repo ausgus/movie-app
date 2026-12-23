@@ -14,17 +14,17 @@ const SearchPage = () => {
 
   const [searchParams, setSearchParams] = useSearchParams();
   const query = searchParams.get('query')?.trim() || '';
-  const serchRef = useRef(null);
+  const searchRef = useRef(null);
   const { movies, loading, error } = useSearchedMovies(query);
 
 
   const onSubmit = (event) => {
     event.preventDefault();
-    const trimmed = serchRef.current.value.trim();
+    const trimmed = searchRef.current.value.trim();
 
     if (!trimmed) {
       toast.warning('검색어를 입력해 주십시오.');
-      serchRef.current.focus();
+      searchRef.current.focus();
       return;
     }
 

@@ -24,9 +24,9 @@ export default function useSearchedMovies(query) {
       } catch (error) {
         if (!controller.signal.aborted) setError(error)
       } finally {
-      if (!controller.signal.aborted) {
-        setLoadedQuery(query);
-        setLoading(false);
+        if (!controller.signal.aborted) {
+          setLoadedQuery(query);
+          setLoading(false);
         }
       }
     }
@@ -34,7 +34,6 @@ export default function useSearchedMovies(query) {
     searchMovies();
     return () => controller.abort();
   }, [query]);
-
 
   //새 검색어의 요청이 끝나기 전에 '검색 결과 없음' 이 뜨지 않게 하기
 
